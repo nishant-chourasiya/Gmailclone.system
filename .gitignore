@@ -6,15 +6,24 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+package.json
+
 
 node_modules
 dist
 dist-ssr
 *.local
+vite
+build/
+.env
 
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
+.firebase.js/
 .idea
 .DS_Store
 *.suo
